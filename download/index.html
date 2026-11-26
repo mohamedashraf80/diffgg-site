@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download diff.gg — install guide</title>
+
+<link rel="icon" href="../icon.png">
+<style>
+:root{--bg:#0d0f13;--s1:#14171d;--s2:#1a1e26;--line:#ffffff12;--tx:#ecedf0;--tx2:#a3a7b3;--tx3:#6f7480;--gold:#e8be5a;--goldbg:#e8be5a14;--win:#4cc38a;--winbg:#4cc38a14;--loss:#f07178;--lossbg:#f0717814}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:5;background:#0d0f13e6;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:12px;height:64px}
+header img{width:30px;height:30px;border-radius:8px}
+.logo{font-weight:800;font-size:19px}.logo span{color:var(--gold)}
+nav{margin-left:auto;display:flex;gap:20px;font-size:14px}nav a{color:var(--tx2)}nav a.lang{color:var(--gold);border:1px solid #e8be5a55;border-radius:8px;padding:0 10px}nav a:hover{color:var(--tx);text-decoration:none}
+.hero{padding:72px 0 40px}
+.badge{display:inline-block;font-size:12.5px;color:var(--gold);background:var(--goldbg);border-radius:999px;padding:4px 12px}
+h1{font-size:44px;line-height:1.15;margin:18px 0 14px;letter-spacing:-.5px}
+.lead{font-size:18px;color:var(--tx2);max-width:760px;margin:0}
+.cta{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--gold);color:#16130b;font-weight:700;border-radius:10px;padding:11px 20px;font-size:15px}
+.btn.ghost{background:transparent;color:var(--tx2);border:1px solid #ffffff22;font-weight:500}
+.btn:hover{text-decoration:none;filter:brightness(1.07)}
+h2{font-size:28px;margin:72px 0 8px;letter-spacing:-.3px}
+.sub{color:var(--tx2);margin:0 0 22px;max-width:760px}
+.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.step{background:var(--s1);border-radius:16px;padding:20px}
+.step .n{font-size:12px;font-weight:700;color:var(--gold)}
+.step b{display:block;font-size:17px;margin:4px 0 6px}
+.step p{margin:0;color:var(--tx2);font-size:14.5px}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:var(--s1);border-radius:16px;padding:20px 22px}
+.card h3{margin:0 0 4px;font-size:16.5px}
+.card p{margin:0;color:var(--tx2);font-size:14.5px}
+.card ul{margin:8px 0 0;padding-left:18px;color:var(--tx2);font-size:14.5px}.card li{margin:3px 0}
+.pill{display:inline-block;font-size:11.5px;font-weight:600;border-radius:6px;padding:1px 8px;margin-left:6px;vertical-align:middle}
+.pill.new{background:var(--goldbg);color:var(--gold)}
+.mapbox{display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:28px;align-items:center}
+.steps{margin:0;padding:0;list-style:none}.steps li{display:flex;gap:12px;margin:12px 0}
+.num{flex:none;width:26px;height:26px;border-radius:50%;background:var(--gold);color:#16130b;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:13px}
+.note{color:var(--tx3);font-size:14px}
+table{width:100%;border-collapse:collapse;background:var(--s1);border-radius:16px;overflow:hidden;font-size:14.5px}
+th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{color:var(--tx3);font-weight:600;font-size:13px}
+td.c{text-align:center;width:120px}
+.y{color:var(--win);font-weight:700}.p{color:var(--gold);font-weight:700}
+tr:last-child td{border-bottom:0}
+ul.plain{padding-left:20px;margin:0}ul.plain li{margin:7px 0;color:var(--tx2)}
+.faq details{background:var(--s1);border-radius:14px;padding:14px 18px;margin-bottom:8px}
+.faq summary{cursor:pointer;font-weight:600}.faq p{color:var(--tx2);margin:8px 0 0}
+footer{border-top:1px solid var(--line);margin-top:80px;padding:28px 0 44px;font-size:12.5px;color:var(--tx3)}
+@media(max-width:820px){h1{font-size:32px}.flow,.feat{grid-template-columns:1fr}.mapbox{grid-template-columns:1fr}nav a{display:none}nav a.lang{display:inline-block}}
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;align-items:start}
+.shot{margin:0;background:var(--s1);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.shot a{display:block;background:#0b0d10}.shot img.fit{max-height:430px;width:auto;margin:0 auto;object-fit:contain}.shot img{display:block;width:100%;height:auto}
+.shot figcaption{padding:12px 16px 14px;font-size:14px;line-height:1.6;color:var(--tx2)}.shot figcaption b{color:var(--tx);display:block;font-size:15px}
+@media(max-width:760px){.shots{grid-template-columns:1fr}}
+</style>
+<link rel="canonical" href="https://diffgg.app/download/">
+<meta name="robots" content="index,follow">
+<style>.dlbox{background:var(--s1);border:1px solid var(--line);border-radius:18px;padding:28px;margin:8px 0 28px}
+.btn.off{opacity:.55;cursor:not-allowed;pointer-events:none}
+ol.isteps{list-style:none;padding:0;margin:0;counter-reset:s;display:grid;gap:12px}
+ol.isteps li{counter-increment:s;background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:16px 18px 16px 58px;position:relative;line-height:1.65;color:var(--tx2)}
+[dir=rtl] ol.isteps li{padding:16px 58px 16px 18px}
+ol.isteps li:before{content:counter(s);position:absolute;inset-inline-start:18px;top:16px;width:26px;height:26px;border-radius:50%;background:var(--gold);color:#16130b;font-weight:800;display:grid;place-items:center;font-size:13px}
+ol.isteps b,ol.isteps strong{color:var(--tx)}ol.isteps li>strong{display:block;margin-bottom:2px}
+ul.req{color:var(--tx2);line-height:1.9}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <img src="../icon.png" alt="">
+  <div class="logo">diff<span>.gg</span></div>
+  <nav><a href="../#how">How it works</a><a href="../#features">Features</a><a href="../#screens">Screenshots</a><a href="../#pricing">Free &amp; Premium</a><a href="../#data">Data</a><a href="../#privacy">Privacy</a><a href="../#faq">FAQ</a><a href="download/">Download</a><a class="lang" href="../ar/download/" lang="ar">العربية</a></nav>
+</div></header>
+
+<main class="wrap">
+<section class="hero">
+  <span class="badge">Coming soon</span>
+  <h1>Download diff.gg</h1>
+  <p class="lead">diff.gg is waiting for approval in Riot Games' Developer Portal. Riot's policies don't allow a public release (not even an open beta) before that, so the download opens the day it's approved.</p>
+  <div class="cta"><span class="btn off" aria-disabled="true">Download for Windows — coming soon</span><a class="btn ghost" href="../">← Back to diff.gg</a></div>
+  <p class="sub" style="margin-top:14px">Want to know when it's out? Email <a href="mailto:mohamedashraf30190@gmail.com">mohamedashraf30190@gmail.com</a>.</p>
+</section>
+<section><h2>What you need</h2><ul class="req"><li>Windows 10 or 11 (64-bit)</li><li>League of Legends installed</li><li>Microsoft Edge or Google Chrome (diff.gg opens in its own app window)</li><li>An internet connection</li></ul></section>
+<section><h2>Install and run</h2><ol class="isteps"><li><strong>Download and unzip</strong>Download the zip from diffgg.app only, right-click it and choose <b>Extract All</b>. Put the folder somewhere fixed, like Documents\diff.gg. Don't run the app from inside the zip.</li><li><strong>Open diff.gg.exe</strong>Double-click <b>diff.gg.exe</b>. Windows may show a blue “Windows protected your PC” box because the app is new: click <b>More info</b> → <b>Run anyway</b>. A diff.gg shortcut is added to your desktop and Start menu.</li><li><strong>Sign in with your Riot ID</strong>Type your Riot ID like <b>Name#TAG</b> and pick your region. You can also continue without signing in, using the League client only.</li><li><strong>Open League</strong>Bottom-left shows <b>League connected</b> when diff.gg sees the client. Your matches and rank load by themselves.</li><li><strong>Play</strong>In champion select diff.gg opens by itself with picks, runes and the full build. The build is also saved to your in-game shop. After the game the report is ready in a few seconds.</li><li><strong>Watch the moment</strong>The first time you press “Watch it” next to a death or kill, diff.gg asks to turn on League's replay feature (one line in League's settings, a backup is kept). Riot keeps replays only for the current patch.</li><li><strong>Updates</strong>diff.gg checks for updates by itself. When one is out you'll see <b>Update now</b>: one click downloads it, checks the file and restarts the app. Very old versions must update before they can be used again.</li></ol></section>
+<section><h2>If something doesn't work</h2><ol class="isteps"><li><strong>“League closed” while League is open</strong>Open the League client first, then diff.gg. If it still says closed, close both and open League, then diff.gg.</li><li><strong>“Can't reach the server”</strong>Check your internet. If Riot is limiting requests, diff.gg waits about two minutes and continues by itself.</li><li><strong>Champion pages or images don't load</strong>Allow diff.gg in your firewall or antivirus; it needs the internet to load champion data.</li><li><strong>Windows deleted or blocked the file</strong>Some antivirus programs flag new apps. Download again from diffgg.app only, then allow it in your antivirus.</li></ol></section>
+<section><h2>Uninstall</h2><p class="sub">In diff.gg Settings, turn off <b>Start with Windows</b>. Then delete the diff.gg folder, the desktop and Start menu shortcuts, and the data folder <b>%APPDATA%\diffgg</b> (your saved matches and reports).</p></section>
+</main>
+
+<footer><div class="wrap">
+  <p>diff.gg isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+  <p>© 2026 diff.gg</p>
+</div></footer>
+</body>
+</html>
