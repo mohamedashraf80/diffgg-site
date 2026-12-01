@@ -60,6 +60,43 @@ footer{border-top:1px solid var(--line);margin-top:80px;padding:28px 0 44px;font
 .shot a{display:block;background:#0b0d10}.shot img.fit{max-height:430px;width:auto;margin:0 auto;object-fit:contain}.shot img{display:block;width:100%;height:auto}
 .shot figcaption{padding:12px 16px 14px;font-size:14px;line-height:1.6;color:var(--tx2)}.shot figcaption b{color:var(--tx);display:block;font-size:15px}
 @media(max-width:760px){.shots{grid-template-columns:1fr}}
+
+/* ===== theme C (Dec 2026): dark aurora + glass ===== */
+:root{--bg:#06070d;--s1:#ffffff08;--s2:#ffffff0e;--line:#ffffff14;--tx:#eef0f8;--tx2:#b0b4c6;--tx3:#7c8096;--gold:#ff8a00;--goldbg:#ff8a001c;--win:#22c55e;--winbg:#22c55e18;--loss:#ff5a5a;--lossbg:#ff5a5a18}
+body{background:#06070d;color:var(--tx);font-family:"Segoe UI","Noto Sans Arabic",Tahoma,system-ui,-apple-system,Roboto,sans-serif;position:relative;overflow-x:hidden}
+.aurora{position:absolute;inset:0 0 auto 0;height:1250px;pointer-events:none;z-index:0;background:radial-gradient(700px 500px at 82% 0%,#ff3d3d3d,transparent 70%),radial-gradient(800px 600px at 8% 18%,#7c3aed33,transparent 70%),radial-gradient(650px 420px at 50% 62%,#ff8a0022,transparent 70%)}
+.aurora:after{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:60px 60px;-webkit-mask-image:radial-gradient(ellipse at 50% 18%,#000 30%,transparent 72%);mask-image:radial-gradient(ellipse at 50% 18%,#000 30%,transparent 72%)}
+main,footer{position:relative;z-index:1}
+a{color:#ffab4d}
+.wrap{max-width:1200px}
+header{background:transparent;border:0;padding-top:14px;backdrop-filter:none}
+header .wrap{height:62px;background:#0b0c14b8;border:1px solid #ffffff16;border-radius:18px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:0 16px;max-width:1200px}
+.logo{font-weight:900}.logo span{background:linear-gradient(90deg,#ff3d3d,#ff9a00);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{gap:22px}nav a{color:var(--tx2)}nav a.lang{color:#ffab4d;border:1px solid #ff8a0055;border-radius:10px;padding:2px 12px}
+.hcta{background:linear-gradient(90deg,#ff3d3d,#ff8a00);color:#160800 !important;font-weight:800;border-radius:12px;padding:8px 16px;font-size:14px;white-space:nowrap}.hcta:hover{text-decoration:none;filter:brightness(1.08)}
+.badge{color:#ffb15c;background:#ff8a001a;border:1px solid #ff8a0040;padding:5px 14px}
+h1{font-size:56px;line-height:1.18;font-weight:900;letter-spacing:-.5px;margin:20px 0 18px}h1 em{font-style:normal;background:linear-gradient(90deg,#ff5a5a,#ffb347);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;color:var(--tx2);line-height:1.9}
+.btn{background:linear-gradient(90deg,#ff3d3d,#ff8a00);color:#160800;font-weight:800;border-radius:14px;padding:14px 26px;font-size:15.5px;box-shadow:0 10px 34px #ff5a1f40}
+.btn.ghost{background:#ffffff0d;color:var(--tx);border:1px solid #ffffff24;box-shadow:none;font-weight:600}
+.btn.off{background:#ffffff12;color:var(--tx2);box-shadow:none;cursor:not-allowed}
+.hero2{display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:center;padding:76px 0 30px}
+.stack{position:relative;height:500px}
+.gl{position:absolute;border-radius:20px;padding:8px;background:#ffffff0d;border:1px solid #ffffff1c;box-shadow:0 30px 80px #000a}.gl img{display:block;width:100%;border-radius:14px}
+.gl1{width:92%;top:0;inset-inline-end:0;transform:rotate(-3deg)}.gl2{width:52%;top:250px;inset-inline-end:46%;transform:rotate(4deg)}.gl3{width:50%;top:290px;inset-inline-end:2%;transform:rotate(-1deg)}
+.chips{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;padding:34px 0 0}.chips span{background:#ffffff0a;border:1px solid #ffffff16;border-radius:999px;padding:10px 18px;font-size:14px;color:#cfd2e0}
+h2{font-size:40px;font-weight:900;letter-spacing:-.3px;margin:96px 0 10px}
+.sub{color:var(--tx2);font-size:16.5px}
+.step,.card,.faq details{background:linear-gradient(180deg,#ffffff0d,#ffffff04);border:1px solid #ffffff14;border-radius:22px}
+.step{padding:24px}.step .n{color:#ff9a3c;letter-spacing:1px}.step b{font-size:19px}
+.card{padding:22px 24px;transition:border-color .2s,transform .2s}.card:hover{border-color:#ff8a0055;transform:translateY(-2px)}.card h3{font-size:17.5px;margin-bottom:6px}
+.pill.new{background:linear-gradient(90deg,#ff3d3d26,#ff8a0026);color:#ffb15c;border-radius:999px;padding:2px 10px}
+.num{background:linear-gradient(135deg,#ff3d3d,#ff8a00);color:#160800}
+table{background:linear-gradient(180deg,#ffffff0b,#ffffff04);border:1px solid #ffffff14;border-radius:22px}
+.p{color:#ffab4d}
+.shot{background:linear-gradient(180deg,#ffffff0b,#ffffff04);border:1px solid #ffffff14;border-radius:22px}.shot a{background:#05060a}
+footer{border-top:1px solid #ffffff12}
+@media(max-width:900px){.hero2{grid-template-columns:1fr;padding-top:40px}.stack{height:300px}.gl2,.gl3{display:none}.gl1{width:100%;transform:none}h1{font-size:38px}h2{font-size:30px}.hcta{display:none}}
 </style>
 <link rel="canonical" href="https://diffgg.app/ar/download/">
 <meta name="robots" content="index,follow">
@@ -74,10 +111,11 @@ ul.req{color:var(--tx2);line-height:1.9}
 </style>
 </head>
 <body>
+<div class="aurora"></div>
 <header><div class="wrap">
   <img src="../../icon.png" alt="">
   <div class="logo" dir="ltr">diff<span>.gg</span></div>
-  <nav><a href="../#how">كيف يعمل</a><a href="../#features">المميزات</a><a href="../#screens">صور</a><a href="../#pricing">المجاني والمميز</a><a href="../#data">البيانات</a><a href="../#privacy">الخصوصية</a><a href="../#faq">أسئلة شائعة</a><a href="download/">التحميل</a><a class="lang" href="../../download/" lang="en">English</a></nav>
+  <nav><a href="../#how">كيف يعمل</a><a href="../#features">المميزات</a><a href="../#screens">صور</a><a href="../#pricing">المجاني والمميز</a><a href="../#data">البيانات</a><a href="../#privacy">الخصوصية</a><a href="../#faq">أسئلة شائعة</a><a href="./">التحميل</a><a class="lang" href="../../download/" lang="en">English</a></nav>
 </div></header>
 
 <main class="wrap">

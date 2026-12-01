@@ -64,22 +64,57 @@ footer{border-top:1px solid var(--line);margin-top:80px;padding:28px 0 44px;font
 .shot a{display:block;background:#0b0d10}.shot img.fit{max-height:430px;width:auto;margin:0 auto;object-fit:contain}.shot img{display:block;width:100%;height:auto}
 .shot figcaption{padding:12px 16px 14px;font-size:14px;line-height:1.6;color:var(--tx2)}.shot figcaption b{color:var(--tx);display:block;font-size:15px}
 @media(max-width:760px){.shots{grid-template-columns:1fr}}
+
+/* ===== theme C (Dec 2026): dark aurora + glass ===== */
+:root{--bg:#06070d;--s1:#ffffff08;--s2:#ffffff0e;--line:#ffffff14;--tx:#eef0f8;--tx2:#b0b4c6;--tx3:#7c8096;--gold:#ff8a00;--goldbg:#ff8a001c;--win:#22c55e;--winbg:#22c55e18;--loss:#ff5a5a;--lossbg:#ff5a5a18}
+body{background:#06070d;color:var(--tx);font-family:"Segoe UI","Noto Sans Arabic",Tahoma,system-ui,-apple-system,Roboto,sans-serif;position:relative;overflow-x:hidden}
+.aurora{position:absolute;inset:0 0 auto 0;height:1250px;pointer-events:none;z-index:0;background:radial-gradient(700px 500px at 82% 0%,#ff3d3d3d,transparent 70%),radial-gradient(800px 600px at 8% 18%,#7c3aed33,transparent 70%),radial-gradient(650px 420px at 50% 62%,#ff8a0022,transparent 70%)}
+.aurora:after{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:60px 60px;-webkit-mask-image:radial-gradient(ellipse at 50% 18%,#000 30%,transparent 72%);mask-image:radial-gradient(ellipse at 50% 18%,#000 30%,transparent 72%)}
+main,footer{position:relative;z-index:1}
+a{color:#ffab4d}
+.wrap{max-width:1200px}
+header{background:transparent;border:0;padding-top:14px;backdrop-filter:none}
+header .wrap{height:62px;background:#0b0c14b8;border:1px solid #ffffff16;border-radius:18px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:0 16px;max-width:1200px}
+.logo{font-weight:900}.logo span{background:linear-gradient(90deg,#ff3d3d,#ff9a00);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{gap:22px}nav a{color:var(--tx2)}nav a.lang{color:#ffab4d;border:1px solid #ff8a0055;border-radius:10px;padding:2px 12px}
+.hcta{background:linear-gradient(90deg,#ff3d3d,#ff8a00);color:#160800 !important;font-weight:800;border-radius:12px;padding:8px 16px;font-size:14px;white-space:nowrap}.hcta:hover{text-decoration:none;filter:brightness(1.08)}
+.badge{color:#ffb15c;background:#ff8a001a;border:1px solid #ff8a0040;padding:5px 14px}
+h1{font-size:56px;line-height:1.18;font-weight:900;letter-spacing:-.5px;margin:20px 0 18px}h1 em{font-style:normal;background:linear-gradient(90deg,#ff5a5a,#ffb347);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;color:var(--tx2);line-height:1.9}
+.btn{background:linear-gradient(90deg,#ff3d3d,#ff8a00);color:#160800;font-weight:800;border-radius:14px;padding:14px 26px;font-size:15.5px;box-shadow:0 10px 34px #ff5a1f40}
+.btn.ghost{background:#ffffff0d;color:var(--tx);border:1px solid #ffffff24;box-shadow:none;font-weight:600}
+.btn.off{background:#ffffff12;color:var(--tx2);box-shadow:none;cursor:not-allowed}
+.hero2{display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:center;padding:76px 0 30px}
+.stack{position:relative;height:500px}
+.gl{position:absolute;border-radius:20px;padding:8px;background:#ffffff0d;border:1px solid #ffffff1c;box-shadow:0 30px 80px #000a}.gl img{display:block;width:100%;border-radius:14px}
+.gl1{width:92%;top:0;inset-inline-end:0;transform:rotate(-3deg)}.gl2{width:52%;top:250px;inset-inline-end:46%;transform:rotate(4deg)}.gl3{width:50%;top:290px;inset-inline-end:2%;transform:rotate(-1deg)}
+.chips{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;padding:34px 0 0}.chips span{background:#ffffff0a;border:1px solid #ffffff16;border-radius:999px;padding:10px 18px;font-size:14px;color:#cfd2e0}
+h2{font-size:40px;font-weight:900;letter-spacing:-.3px;margin:96px 0 10px}
+.sub{color:var(--tx2);font-size:16.5px}
+.step,.card,.faq details{background:linear-gradient(180deg,#ffffff0d,#ffffff04);border:1px solid #ffffff14;border-radius:22px}
+.step{padding:24px}.step .n{color:#ff9a3c;letter-spacing:1px}.step b{font-size:19px}
+.card{padding:22px 24px;transition:border-color .2s,transform .2s}.card:hover{border-color:#ff8a0055;transform:translateY(-2px)}.card h3{font-size:17.5px;margin-bottom:6px}
+.pill.new{background:linear-gradient(90deg,#ff3d3d26,#ff8a0026);color:#ffb15c;border-radius:999px;padding:2px 10px}
+.num{background:linear-gradient(135deg,#ff3d3d,#ff8a00);color:#160800}
+table{background:linear-gradient(180deg,#ffffff0b,#ffffff04);border:1px solid #ffffff14;border-radius:22px}
+.p{color:#ffab4d}
+.shot{background:linear-gradient(180deg,#ffffff0b,#ffffff04);border:1px solid #ffffff14;border-radius:22px}.shot a{background:#05060a}
+footer{border-top:1px solid #ffffff12}
+@media(max-width:900px){.hero2{grid-template-columns:1fr;padding-top:40px}.stack{height:300px}.gl2,.gl3{display:none}.gl1{width:100%;transform:none}h1{font-size:38px}h2{font-size:30px}.hcta{display:none}}
 </style>
 </head>
 <body>
+<div class="aurora"></div>
 <header><div class="wrap">
   <img src="icon.png" alt="">
   <div class="logo">diff<span>.gg</span></div>
-  <nav><a href="#how">How it works</a><a href="#features">Features</a><a href="#screens">Screenshots</a><a href="#pricing">Free &amp; Premium</a><a href="#data">Data</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a><a href="download/">Download</a><a class="lang" href="ar/" lang="ar">العربية</a></nav>
+  <nav><a href="#how">How it works</a><a href="#features">Features</a><a href="#screens">Screenshots</a><a href="#pricing">Free &amp; Premium</a><a href="#data">Data</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a><a href="download/">Download</a><a class="lang" href="ar/" lang="ar">العربية</a></nav><a class="hcta" href="#contact">Get early access</a>
 </div></header>
 
 <main class="wrap">
-<section class="hero">
-  <span class="badge">In development — early access planned</span>
-  <h1>Your League coach,<br>from champ select to the last death.</h1>
-  <p class="lead">diff.gg is a Windows app for League of Legends. In champion select it suggests a champion for this draft and builds your items against the enemy team. On the loading screen it tells you who you're really playing against. After the match it explains every death and kill, and opens the exact moment in the replay.</p>
-  <div class="cta"><a class="btn" href="#contact">Get early access</a><a class="btn ghost" href="#features">See the features</a></div>
-</section>
+<section class="hero hero2"><div class="htext"><span class="badge">In development — early access planned</span><h1>Know why you lose.<br><em>Win your next game.</em></h1><p class="lead">diff.gg is a Windows app for League of Legends. In champion select it picks your champion and builds your items against the enemy team, on the loading screen it shows who you're really facing, and after every game it tells you the real reason you lost and opens the exact moment in the replay.</p><div class="cta"><a class="btn" href="#contact">Get early access</a><a class="btn ghost" href="#features">See the features</a></div></div>
+  <div class="stack" aria-hidden="true"><div class="gl gl1"><img src="shots/game-review.jpg" alt="Game Review"></div><div class="gl gl2"><img src="shots/wrapped.jpg" alt="Wrapped"></div><div class="gl gl3"><img src="shots/friends.jpg" alt="Friends leaderboard"></div></div></section>
+<div class="chips"><span>⚡ Automatic report after every game</span><span>🎯 The real reason you lost</span><span>▶ Watch the moment in the replay</span><span>🌐 Fully in English and Arabic</span><span>💸 A complete free version</span></div>
 
 <section id="how">
   <h2>How it works</h2>
@@ -96,7 +131,7 @@ footer{border-top:1px solid var(--line);margin-top:80px;padding:28px 0 44px;font
   <p class="sub">Everything below works in English and Arabic.</p>
   <div class="feat">
     <div class="card"><h3>Why you lost <span class="pill new">New</span></h3><p>After every loss: what actually decided the game, with the numbers behind it. An AFK player, repeated solo deaths that look like inting, a lane that collapsed by minute 14, objectives given away, or a player caught alone before Baron. Each comes with the evidence, what should have happened, and a button to watch the moment.</p></div>
-    <div class="card"><h3>Game Review <span class="pill new">Premium</span></h3><p>Your chance to win step by step, from real ranked games, and a rating for each of your moments (great, good, mistake, blunder) by how much it changed that chance, with what happened, why it mattered and the better move.</p></div>
+    <div class="card"><h3>Game Review <span class="pill new">New</span></h3><p>Your chance to win step by step, from real ranked games, and a rating for each of your moments (great, good, mistake, blunder) by how much it changed that chance, with what happened, why it mattered and the better move.</p></div>
     <div class="card"><h3>Draft analysis <span class="pill new">Premium</span></h3><p>After champ select, before the game: when your draft is stronger (short or long game), each team's strengths and damage split, and a 3-point game plan that names the champions in front of you.</p></div>
     <div class="card"><h3>Friends leaderboard <span class="pill new">New</span></h3><p>Pick friends from your League list or add them by Riot ID, and see this week's ranking: most LP gained, win rate, KDA, fewest deaths. They don't need diff.gg.</p></div>
     <div class="card"><h3>Achievements and challenges <span class="pill new">Premium</span></h3><p>Levels and points, three new challenges every week (the first built on the mistake you repeat most), and badges like Pentakill, five wins in a row and ten S games.</p></div>
@@ -165,7 +200,6 @@ footer{border-top:1px solid var(--line);margin-top:80px;padding:28px 0 44px;font
       <figure class="shot"><a href="shots/achievements.jpg" target="_blank" rel="noopener"><img src="shots/achievements.jpg" width="1400" height="720" loading="lazy" alt="Achievements and challenges"></a><figcaption><b>Achievements and challenges (Premium)</b>Levels and points, this week's challenges, and badges with the date each was earned.</figcaption></figure>
       <figure class="shot"><a href="shots/wrapped.jpg" target="_blank" rel="noopener"><img src="shots/wrapped.jpg" width="1400" height="646" loading="lazy" alt="diff.gg Wrapped"></a><figcaption><b>diff.gg Wrapped</b>Your season as Story-sized cards, ready to share.</figcaption></figure>
       <figure class="shot"><a href="shots/season.jpg" target="_blank" rel="noopener"><img src="shots/season.jpg" width="1400" height="811" loading="lazy" alt="Champions & season"></a><figcaption><b>Champions & season</b>Every game since January from Riot's history: win rate per champion, your best 3, every role, and who you play with.</figcaption></figure>
-      <figure class="shot"><a href="shots/champselect.jpg" target="_blank" rel="noopener"><img src="shots/champselect.jpg" width="900" height="884" loading="lazy" alt="Champion select"></a><figcaption><b>Champion select</b>Rune pages as tabs and the full build in buying order, saved to the in-game shop.</figcaption></figure>
       <figure class="shot"><a href="shots/settings.jpg" target="_blank" rel="noopener"><img src="shots/settings.jpg" class="fit" width="550" height="885" loading="lazy" alt="Background and settings"></a><figcaption><b>Background and settings</b>Pick any champion skin as the background, and turn on the automatic report after every game.</figcaption></figure>
       <figure class="shot"><a href="shots/share.jpg" target="_blank" rel="noopener"><img src="shots/share.jpg" class="fit" width="720" height="900" loading="lazy" alt="Share card"></a><figcaption><b>Share card</b>One image with any game's result, grade and highlights.</figcaption></figure>
     </div>
@@ -173,7 +207,7 @@ footer{border-top:1px solid var(--line);margin-top:80px;padding:28px 0 44px;font
 
 <section id="pricing">
   <h2>Free &amp; Premium</h2>
-  <p class="sub">diff.gg will always have a full free version: every report with each death and kill in the replay and why you lost, all of champion select, season stats, the loading screen, the friends leaderboard and Wrapped. Premium is planned for later and adds Game Review, draft analysis, achievements and challenges, long-term progress, a weekly summary and goal, and multiple accounts — never an in-game advantage. Nothing is charged today.</p>
+  <p class="sub">diff.gg will always have a full free version: every report with each death and kill in the replay why you lost and Game Review, all of champion select, season stats, the loading screen, the friends leaderboard and Wrapped. Premium is planned for later and adds draft analysis, achievements and challenges, long-term progress, a weekly summary and goal, and multiple accounts — never an in-game advantage. Nothing is charged today.</p>
   <table>
     <tr><th>Feature</th><th class="c">Free</th><th class="c">Premium <span style="font-weight:400">(planned)</span></th></tr>
     <tr><td>Post-match report: summary, deaths, kills, fights, build, grade</td><td class="c y">✓</td><td class="c y">✓</td></tr>
@@ -185,10 +219,10 @@ footer{border-top:1px solid var(--line);margin-top:80px;padding:28px 0 44px;font
     <tr><td>Custom background (any champion skin)</td><td class="c y">✓</td><td class="c y">✓</td></tr>
     <tr><td>“Watch the moment”: each death and kill opened in the replay</td><td class="c y">✓</td><td class="c y">✓</td></tr>
     <tr><td>Why you lost, after every loss</td><td class="c y">✓</td><td class="c y">✓</td></tr>
+    <tr><td>Game Review: win chance step by step and a rating for each of your moments</td><td class="c y">✓</td><td class="c y">✓</td></tr>
     <tr><td>Weekly friends leaderboard, diff.gg Wrapped</td><td class="c y">✓</td><td class="c y">✓</td></tr>
     <tr><td>Full history and long-term progress (all your games, not only recent ones)</td><td class="c">—</td><td class="c p">✓</td></tr>
     <tr><td>Achievements, weekly challenges and badges</td><td class="c">—</td><td class="c p">✓</td></tr>
-    <tr><td>Game Review: win chance step by step and a rating for each of your moments</td><td class="c">—</td><td class="c p">✓</td></tr>
     <tr><td>Draft analysis: when your draft is stronger, and a game plan</td><td class="c">—</td><td class="c p">✓</td></tr>
     <tr><td>Weekly summary: this week vs last week</td><td class="c">—</td><td class="c p">✓</td></tr>
     <tr><td>Weekly training goal built from your most repeated mistake</td><td class="c">—</td><td class="c p">✓</td></tr>
